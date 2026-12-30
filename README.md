@@ -23,7 +23,7 @@
 | [**sor-mdc-guide**](https://github.com/billiswen-png/sor-mdc-guide) | 永豐期貨 SOR／MDC 非官方繁體中文技術手冊。從登入、行情訂閱、分 K 建立、SQLite 儲存，到本機回測與即時模擬，附 `sormdc` 套件，Windows 與 Apple Silicon 都能跑。[閱讀教學網站 →](https://billiswen-png.github.io/sor-mdc-guide/) | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![Release](https://img.shields.io/github/v/release/billiswen-png/sor-mdc-guide?style=flat&color=0F766E) |
 | [**ai-quant-course**](https://github.com/billiswen-png/ai-quant-course) | 我在師大研究所授課的「AI × 量化交易」課程網站。七週帶學生做出 Paper Trading 原型，第八週成果發表；含課程地圖、每週教材、作業與專題規範。 | ![Astro](https://img.shields.io/badge/-Astro-BC52EE?style=flat&logo=astro&logoColor=white) ![Cloudflare Pages](https://img.shields.io/badge/-Cloudflare%20Pages-F38020?style=flat&logo=cloudflare&logoColor=white) |
 | [**Smile 當沖**](https://github.com/billiswen-png/Smile-Downloads) | Android 看盤 App：行情資訊、市場分析與模擬操作。會員邀請制，每版附 SHA-256 校驗值與發行憑證指紋。 | ![Android](https://img.shields.io/badge/-Android-3DDC84?style=flat&logo=android&logoColor=white) |
-| [**ahem**](https://github.com/Chuanyin1202/ahem) | 咳咳。會議裡那個敢插嘴的 AI 主席：即時聆聽 Discord 會議，該開口時就開口。共同主事者之一。 | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![Discord](https://img.shields.io/badge/-Discord-5865F2?style=flat&logo=discord&logoColor=white) |
+| [**ahem**](https://github.com/Chuanyin1202/ahem) | 咳咳。會議裡那個敢插嘴的 AI 主席：即時聆聽 Discord 會議，該開口時就開口。共同協作者。 | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![Discord](https://img.shields.io/badge/-Discord-5865F2?style=flat&logo=discord&logoColor=white) |
 
 ### 我怎麼做事
 
